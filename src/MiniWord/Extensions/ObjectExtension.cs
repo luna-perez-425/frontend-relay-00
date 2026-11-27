@@ -83,3 +83,5 @@ namespace MiniSoftware.Extensions
 	}
 }
 // 4f12d8
+
+// 96dc5b

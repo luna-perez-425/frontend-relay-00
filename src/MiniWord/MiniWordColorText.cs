@@ -13,3 +13,5 @@ namespace MiniSoftware
         public string HighlightColor { get; set; }
     }
 }
+
+// a9cfde

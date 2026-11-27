@@ -12,3 +12,5 @@ namespace MiniSoftware
         public string Separator { get; set; }
     }
 }
+
+// 32f0cf
